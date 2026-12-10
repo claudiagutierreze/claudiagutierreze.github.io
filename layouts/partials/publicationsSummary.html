@@ -1,0 +1,9 @@
+<div class="resume-item d-flex flex-column flex-md-row mb-4">
+  <div class="publication-content mr-auto">
+    <h3 class="mb-0">{{ with .Params.link }}<a href="{{ . }}">{{ $.Title }}</a>{{ else }}{{ .Title }}{{ end }}</h3>
+    <div>{{ .Description | safeHTML }}</div>
+  </div>
+  <div class="resume-date text-md-right">
+    <span class="text-primary">{{ .Date.Format "2006" }}</span>
+  </div>
+</div>

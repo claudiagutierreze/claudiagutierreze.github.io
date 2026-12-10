@@ -1,0 +1,68 @@
+[
+  {
+    "grouping": "Programming and data",
+    "skills": [
+      "R",
+      "Python",
+      "Bash",
+      {
+        "name": "CDO",
+        "devicon": "none"
+      },
+      {
+        "name": "NetCDF",
+        "devicon": "none"
+      }
+    ]
+  },
+  {
+    "grouping": "Climate data and models",
+    "skills": [
+      {
+        "name": "ERA5",
+        "devicon": "none"
+      },
+      {
+        "name": "MERRA-2",
+        "devicon": "none"
+      },
+      {
+        "name": "COSMO-REA6",
+        "devicon": "none"
+      },
+      {
+        "name": "EURO-CORDEX",
+        "devicon": "none"
+      },
+      {
+        "name": "Med-CORDEX",
+        "devicon": "none"
+      },
+      {
+        "name": "CORDEX-CORE",
+        "devicon": "none"
+      },
+      {
+        "name": "CMIP6",
+        "devicon": "none"
+      }
+    ]
+  },
+  {
+    "grouping": "Languages",
+    "skills": [
+      {
+        "name": "Spanish (native)",
+        "devicon": "none"
+      },
+      {
+        "name": "English",
+        "devicon": "none"
+      },
+      {
+        "name": "French (basic)",
+        "devicon": "none"
+      }
+    ]
+  }
+]

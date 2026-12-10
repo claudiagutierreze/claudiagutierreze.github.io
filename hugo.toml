@@ -7,7 +7,7 @@ enableGitInfo = false
 [params]
 firstName = "Claudia"
 lastName = "Gutiérrez"
-address = "Universidad de Alcalá, Spain"
+address = "University of Alcalá, Spain"
 email = "claudia.gutierreze@uah.es"
 profileImage = "img/profile.jpg"
 showQr = false
@@ -15,7 +15,7 @@ showContact = false
 showBoards = false
 showCertifications = false
 showSocializations = true
-sections = ["publications", "experience", "education", "skills"]
+sections = ["publications", "creations", "experience", "education", "skills"]
 
 [[params.handles]]
   name = "ORCID"
@@ -25,6 +25,10 @@ sections = ["publications", "experience", "education", "skills"]
 [[params.handles]]
   name = "LinkedIn"
   link = "https://www.linkedin.com/in/claudiagutierrezescribano/"
+
+[[params.handles]]
+  name = "GitHub"
+  link = "https://github.com/claudiagutierreze"
 
 [outputs]
 home = ["HTML", "JSON"]
